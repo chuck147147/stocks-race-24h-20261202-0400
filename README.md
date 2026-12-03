@@ -1,3 +1,7 @@
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![Rank](https://make.fun/badge/stocks-race-24h-20261202-0400/chuck147147/stocks-race-24h-20261202-0400/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![Reward](https://make.fun/badge/stocks-race-24h-20261202-0400/chuck147147/stocks-race-24h-20261202-0400/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
 # Stocks Race Bot — make.fun stocks-race-24h-20261202-0400
 
 A 24-hour tokenized-stock trading bot. Strategy: start 95% invested across the
